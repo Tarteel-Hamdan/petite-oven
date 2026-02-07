@@ -1,0 +1,213 @@
+.card-custom {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card-custom:hover {
+  transform: translateY(-5px);
+}
+
+.card-custom::before,
+.card-custom::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(180, 140, 100, 0.15); /* لون خفيف */
+  opacity: 0;
+  transition: 0.4s;
+  pointer-events: none;
+}
+
+.card-custom::before {
+  top: -100%;
+  left: -100%;
+}
+
+.card-custom::after {
+  bottom: -100%;
+  right: -100%;
+}
+
+.card-custom:hover::before {
+  top: 0;
+  left: 0;
+  opacity: 1;
+}
+
+.card-custom:hover::after {
+  bottom: 0;
+  right: 0;
+  opacity: 1;
+}
+
+.thank-card {
+  height: 260px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.thank-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thank-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+.thank-content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.thank-user img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  object-fit: cover;
+}
+
+/* Hover Effect */
+.thank-card:hover .thank-bg {
+  transform: scale(1.05);
+}
+
+.thank-bg {
+  transition: 0.4s ease;
+}
+
+.news-section {
+  padding: 60px 8%;
+  background: #f7f7f7;
+}
+
+.news-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.news-card {
+  display: flex;
+  align-items: stretch;
+  background: #fff;
+  margin-bottom: 30px;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.news-card.left {
+  flex-direction: row;
+}
+
+.news-card.right {
+  flex-direction: row-reverse;
+}
+
+.news-image {
+  width: 40%;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.4s ease;
+}
+
+.news-card:hover .news-image {
+  transform: scale(1.05);
+}
+
+.news-content {
+  width: 60%;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.news-content h3 {
+  color: #070707;
+  margin-bottom: 30px;
+}
+
+.news-content small {
+  display: block;
+  margin-bottom: 15px;
+  color: #090909;
+  margin-bottom: 30px;
+}
+
+.news-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+
+.news-buttons button {
+  border: none;
+  padding: 8px 14px;
+  background: #eaeaea;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.news-buttons button:hover {
+  background: #5a5959;
+  color: #fff;
+}
+
+/* Images */
+.lemon {
+  background-image: url("../image/Lemon-Cheesecake.jpeg");
+}
+
+.choco {
+  background-image: url("../image/Chocolate-Chip-Cookies.jpeg");
+}
+
+.oatmeal {
+  background-image: url("../image/Oatmeal-Cookies.jpeg");
+}
+
+.velvet {
+  background-image: url("../image/Red-Velvet-Cake.jpeg");
+}
+
+.icon-img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  margin: auto;
+}
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.footer-section {
+  background-color: #1b1c1c; /* نفس الرمادي بالصورة */
+}
+
+.footer-logo {
+  width: 90px;
+  height: auto;
+}
+
+.footer-copy {
+  color: #8d8c8b;
+  font-weight: 600;
+}
+
+

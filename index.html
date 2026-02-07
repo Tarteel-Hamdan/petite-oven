@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Petite Oven</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="css/all.css">
+</head>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+  <div class="container-fluid">
+
+    <!-- Logo + Name -->
+    <a class="navbar-brand fw-bold" href="#">
+      <img src="image/logo.jpeg" width="40"> Petite Oven
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto ms-3">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+
+        <!-- Menu Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Menu
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">French Pastries</a></li>
+            <li><a class="dropdown-item" href="#">Cakes</a></li>
+            <li><a class="dropdown-item" href="#">Oriental Sweets</a></li>
+            <li><a class="dropdown-item" href="#">Cookies</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+
+      <!-- Search -->
+      <form class="d-flex me-2">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn btn-outline-light">Search</button>
+      </form>
+
+      <!-- Login Button -->
+      <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#loginModal">
+        Login
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="position-fixed top-50 end-0 translate-middle-y me-3 z-3">
+  <div class="d-flex flex-column gap-2">
+    <a href="#" class="btn btn btn-dark"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" class="btn btn btn-dark"><i class="fab fa-twitter"></i></a>
+    <a href="#" class="btn btn btn-dark"><i class="fab fa-instagram"></i></a>
+    <a href="#" class="btn btn btn-dark"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+</div>
+<div id="mainCarousel" class="carousel slide vh-100" data-bs-ride="carousel">
+
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+    <button data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+    <button data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <img src="image/Croissant-Pastries.jpeg" class="d-block w-100 vh-100 object-fit-cover">
+      <div class="carousel-caption bg-dark bg-opacity-75 rounded p-3">
+        <h4>Pastries</h4>
+        <p>Fresh French pastries baked daily.</p>
+        <button class="btn btn-outline-light">Call Us</button>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <img src="image/Cakes.jpeg" class="d-block w-100 vh-100 object-fit-cover">
+      <div class="carousel-caption bg-dark bg-opacity-75 rounded p-3">
+        <h4>Cakes</h4>
+        <p>Rich cakes for every occasion.</p>
+        <button class="btn btn-outline-light">Call Us</button>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="carousel-item">
+      <img src="image/Oriental-Sweets.jpeg" class="d-block w-100 vh-100 object-fit-cover">
+      <div class="carousel-caption bg-dark bg-opacity-75 rounded p-3">
+        <h4>Oriental Sweets</h4>
+        <p>Authentic taste from the east.</p>
+        <button class="btn btn-outline-light">Call Us</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Arrows -->
+  <button class="carousel-control-prev" data-bs-target="#mainCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" data-bs-target="#mainCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+<div class="modal fade" id="loginModal">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Log in</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <input type="email" class="form-control mb-3" placeholder="Email address">
+        <input type="password" class="form-control mb-3" placeholder="Password">
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox">
+          <label class="form-check-label">Remember me</label>
+        </div>
+        <button class="btn btn btn-dark w-100">Log in</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+<section class="py-5 bg-dark text-white">
+  <div class="container text-center">
+    <h2 class="mb-3">Welcome</h2>
+
+    <p class="mb-4">
+      Welcome to Petite Oven - where passion meets flavor.
+      We craft delicious pastries and desserts using premium ingredients,
+      delivering a warm and delightful experience in every bite.
+    </p>
+
+    <button class="btn btn-outline-light px-4">
+      Learn More
+    </button>
+  </div>
+</section>
+
+<section class="py-4 bg-light">
+  <div class="container text-center">
+    <h3 class="fw-semibold">
+      The Most Famous Dishes In Our Restaurant
+    </h3>
+  </div>
+</section>
+
+<section class="py-4 bg-light">
+  <h2 class="text-center mb-4">Our Delicious Categories</h2>
+
+  <div class="accordion" id="dessertAccordion">
+
+    <!-- French Pastries -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#pastries">
+          French Pastries
+        </button>
+      </h2>
+      <div id="pastries" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+          Classic French pastries made with rich butter and premium ingredients, including croissants, éclairs, almond tarts, and mille-feuille.
+        </div>
+      </div>
+    </div>
+
+    <!-- Cakes -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#cakes">
+          Cakes
+        </button>
+      </h2>
+      <div id="cakes" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          Soft and flavorful cakes perfect for every occasion, such as vanilla berry cake, chocolate ganache cake, and lemon cheesecake.
+        </div>
+      </div>
+    </div>
+
+    <!-- Oriental Sweets -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#oriental">
+          Oriental Sweets
+        </button>
+      </h2>
+      <div id="oriental" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          Authentic oriental desserts prepared with traditional recipes, including baklava and basbousa, rich in flavor and heritage.
+        </div>
+      </div>
+    </div>
+
+    <!-- Cookies -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#cookies">
+          Cookies
+        </button>
+      </h2>
+      <div id="cookies" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          Freshly baked cookies with a perfect crunch and soft center, such as chocolate chip cookies and oatmeal cookies.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="py-4 bg-light">
+  <h3 class="text-center mb-3">Translate from Arabic to English</h3>
+
+  <textarea class="form-control mb-3" rows="4" placeholder="Write here..."></textarea>
+
+  <button type="button"
+        class="btn btn-dark copy-btn"
+        data-bs-toggle="modal"
+        data-bs-target="#copyModal">
+  Copy
+</button>
+
+</section>
+<section class="py-4 bg-light">
+  <h3 class="text-center mb-3">Translate from Arabic to Frensh</h3>
+
+  <textarea class="form-control mb-3" rows="4" placeholder="Write here..."></textarea>
+
+  <button type="button"
+        class="btn btn-dark copy-btn"
+        data-bs-toggle="modal"
+        data-bs-target="#copyModal">
+  Copy
+</button>
+
+</section>
+
+<section class="py-4 bg-light">
+  <h3 class="text-center mb-3">Translate from Arabic to German</h3>
+
+ <textarea id="text-ar-en" class="form-control mb-3" rows="4" placeholder="Write here..."></textarea>
+
+
+  <button type="button"
+        class="btn btn-dark copy-btn"
+        data-bs-toggle="modal"
+        data-bs-target="#copyModal">
+  Copy
+</button>
+
+
+</section>
+<div class="modal fade" id="copyModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Restaurant</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        the message copied
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Ok</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+<div class="position-fixed top-0 start-0 w-100 h-100" style="z-index:-1;">
+  <img src="image/home.jpeg"
+       class="w-100 h-100"
+       style="object-fit: cover;">
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<section class="bg-light py-5">
+<div class="container py-5 text-center text-black">
+  <h3 class="py-4 bg-light">
+    The Most Famous Dishes In Our Restaurant
+  </h3>
+</div>
+<div class="container py-5 bg-light">
+  <div class="row g-4 mb-4">
+
+    <!-- Card 1 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card card-custom h-100 shadow">
+        <img src="image/Butter-Croissant.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Butter Croissant</h5>
+          <p class="card-text">
+            Classic French croissant, flaky and buttery.
+          </p>
+          <button class="btn btn btn-dark">SHOW</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card card-custom h-100 shadow">
+        <img src="image/Chocolate-Eclair.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Chocolate Éclair</h5>
+          <p class="card-text">
+            Filled with rich chocolate cream.
+          </p>
+          <button class="btn btn btn-dark">SHOW</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card card-custom h-100 shadow">
+        <img src="image/Almond-Tart.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Almond Tart</h5>
+          <p class="card-text">
+            Crunchy almond filling with buttery base.
+          </p>
+          <button class="btn btn btn-dark">SHOW</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="row g-4 mb-4">
+    <!-- Card 4 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card card-custom h-100 shadow">
+        <img src="image/Mille-feuille.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Mille-feuille</h5>
+          <p class="card-text">
+            Layered pastry with smooth cream.
+          </p>
+          <button class="btn btn btn-dark">SHOW</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card card-custom h-100 shadow">
+        <img src="image/Vanilla-Berry-Cake.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Vanilla Berry Cake</h5>
+          <p class="card-text">
+            Soft vanilla cake with fresh berries.
+          </p>
+          <button class="btn btn btn-dark">SHOW</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card card-custom h-100 shadow">
+        <img src="image/Chocolate-Ganache-Cake.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Chocolate Ganache</h5>
+          <p class="card-text">
+            Deep chocolate flavor with smooth ganache.
+          </p>
+          <button class="btn btn btn-dark">SHOW</button>
+        </div>
+      </div>
+    </div>
+</div>
+<div class="row g-4 mb-4">
+    <!-- Card 7 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card card-custom h-100 shadow">
+        <img src="image/Baklava.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Baklava</h5>
+          <p class="card-text">
+            Traditional oriental sweet with nuts & honey.
+          </p>
+          <button class="btn btn btn-dark">SHOW</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="card card-custom h-100 shadow">
+        <img src="image/Basbousa.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Basbousa</h5>
+          <p class="card-text">
+            Semolina cake soaked with syrup.
+          </p>
+          <button class="btn btn btn-dark">SHOW</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<section class="bg-light py-5">
+<div class="container py-5 bg-white text-center">
+  <h4>Thanks & Appreciation</h4>
+</div>
+</section>
+<section class="bg-light py-5">
+  <div class="container">
+
+    <div class="row justify-content-center g-4">
+
+      <div class="col-md-4">
+        <div class="thank-card position-relative text-white">
+          <!-- Background Image -->
+          <img src="image/Ahmed.jpeg" class="thank-bg">
+          <!-- Overlay -->
+          <div class="thank-overlay"></div>
+          <!-- Content -->
+          <div class="thank-content p-3">
+            <!-- Top -->
+            <h6 class="fw-bold">All Thanks And Appreciation</h6>
+            <div class="d-flex align-items-center mb-3">
+              <i class="fa-solid fa-clock text-warning me-2"></i>
+              <small>June 22, 2023</small>
+            </div>
+            <!-- Bottom -->
+            <div class="thank-user">
+              <img src="image/Ahmed.jpeg">
+              <h6 class="mt-2 mb-0">Chef Ahmad</h6>
+              <small>Head Pastry Chef</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="thank-card position-relative text-white">
+          <!-- Background Image -->
+          <img src="image/Lina.jpeg" class="thank-bg">
+          <!-- Overlay -->
+          <div class="thank-overlay"></div>
+          <!-- Content -->
+          <div class="thank-content p-3">
+            <!-- Top -->
+            <h6 class="fw-bold">All Thanks And Appreciation</h6>
+            <div class="d-flex align-items-center mb-3">
+              <i class="fa-solid fa-clock text-warning me-2"></i>
+              <small>June 22, 2023</small>
+            </div>
+            <!-- Bottom -->
+            <div class="thank-user">
+              <img src="image/Lina.jpeg">
+              <h6 class="mt-2 mb-0">Chef Lina</h6>
+              <small>Cake Specialist</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="thank-card position-relative text-white">
+          <!-- Background Image -->
+          <img src="image/Omar.jpeg" class="thank-bg">
+          <!-- Overlay -->
+          <div class="thank-overlay"></div>
+          <!-- Content -->
+          <div class="thank-content p-3">
+            <!-- Top -->
+            <h6 class="fw-bold">All Thanks And Appreciation</h6>
+            <div class="d-flex align-items-center mb-3">
+              <i class="fa-solid fa-clock text-warning me-2"></i>
+              <small>June 22, 2023</small>
+            </div>
+            <!-- Bottom -->
+            <div class="thank-user">
+              <img src="image/Omar.jpeg">
+              <h6 class="mt-2 mb-0">Omar</h6>
+              <small>Customer Experience Manager</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="news-section">
+  <h2 class="news-title">Restaurant News</h2>
+
+  <!-- Card 1 - Image Right -->
+  <div class="news-card right">
+    <div class="news-content">
+      <h3>Podcast Title</h3>
+      <small>Mon, May 25th 2020</small>
+      <p>
+        In our kitchen, passion doesn’t stop at taste alone. It extends to
+        innovation and renewal in every detail of our dishes and services.
+      </p>
+
+      <div class="news-buttons">
+        <button><i class="fa-solid fa-microphone"></i> Podcast</button>
+        <button><i class="fa-regular fa-clock"></i> 43 mins</button>
+        <button><i class="fa-solid fa-play"></i> Play Episode</button>
+      </div>
+    </div>
+
+    <div class="news-image lemon"></div>
+  </div>
+
+  <!-- Card 2 - Image Left -->
+  <div class="news-card left">
+    <div class="news-image choco"></div>
+
+    <div class="news-content">
+      <h3>Podcast Title</h3>
+      <small>Mon, May 25th 2020</small>
+      <p>
+        Discover the story behind our signature cookies made with love and
+        premium chocolate.
+      </p>
+
+      <div class="news-buttons">
+        <button><i class="fa-solid fa-microphone"></i> Podcast</button>
+        <button><i class="fa-regular fa-clock"></i> 43 mins</button>
+        <button><i class="fa-solid fa-play"></i> Play Episode</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3 - Image Right -->
+  <div class="news-card right">
+    <div class="news-content">
+      <h3>Podcast Title</h3>
+      <small>Mon, May 25th 2020</small>
+      <p>
+        A warm oatmeal cookie experience that brings comfort in every bite.
+      </p>
+
+      <div class="news-buttons">
+        <button><i class="fa-solid fa-microphone"></i> Podcast</button>
+        <button><i class="fa-regular fa-clock"></i> 43 mins</button>
+        <button><i class="fa-solid fa-play"></i> Play Episode</button>
+      </div>
+    </div>
+
+    <div class="news-image oatmeal"></div>
+  </div>
+
+  <!-- Card 4 - Image Left -->
+  <div class="news-card left">
+    <div class="news-image velvet"></div>
+
+    <div class="news-content">
+      <h3>Podcast Title</h3>
+      <small>Mon, May 25th 2020</small>
+      <p>
+        A classic red velvet cake with rich flavor and smooth frosting.
+      </p>
+
+      <div class="news-buttons">
+        <button><i class="fa-solid fa-microphone"></i> Podcast</button>
+        <button><i class="fa-regular fa-clock"></i> 43 mins</button>
+        <button><i class="fa-solid fa-play"></i> Play Episode</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-light py-5">
+<div class="container my-5">
+  <div class="row justify-content-center text-center g-4">
+
+    <!-- Card 1 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card shadow-sm p-4 h-100">
+        <h5 class="mb-3">Subscribe Now</h5>
+
+        <i class="fa-brands fa-whatsapp fa-4x text-success mb-3"></i>
+
+        <a href="#" class="link-primary">Go To Link</a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card shadow-sm p-4 h-100">
+        <h5 class="mb-3">Subscribe Now</h5>
+
+        <i class="fa-brands fa-instagram fa-4x text-danger mb-3"></i>
+
+
+        <a href="#" class="link-primary">Go To Link</a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card shadow-sm p-4 h-100">
+        <h5 class="mb-3">Subscribe Now</h5>
+
+        <i class="fa-brands fa-linkedin fa-4x  mb-3" style="color: #3f5f97;"></i>
+
+
+        <a href="#" class="link-primary">Go To Link</a>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-md-3 col-sm-6">
+      <div class="card shadow-sm p-4 h-100">
+        <h5 class="mb-3">Subscribe Now</h5>
+
+        <i class="fa-brands fa-square-twitter fa-4x mb-3" style="color: #2b63c5;"></i>
+
+        <a href="#" class="link-primary">Go To Link</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<footer class="footer-section text-white py-5">
+  <div class="container">
+    <div class="row text-center">
+
+      <!-- Column 1 -->
+      <div class="col-md-4 mb-4">
+        <img src="image/logo.jpeg" class="footer-logo mb-3" alt="logo">
+        <hr>
+        <h5 class="fw-bold">Good Company</h5>
+        <p class="mb-1">Tel: 000-000-000</p>
+        <p class="mb-1">Address: EGYPT</p>
+        <p>Fax: 000-000-000</p>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="col-md-4 mb-4">
+        <img src="image/logo.jpeg" class="footer-logo mb-3" alt="logo">
+        <hr>
+        <h5 class="fw-bold">Important Links</h5>
+        <p class="mb-1">Visit Us</p>
+        <p class="mb-1">Take A Look</p>
+        <p>Your Health Is More Important</p>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="col-md-4 mb-4">
+        <img src="image/logo.jpeg" class="footer-logo mb-3" alt="logo">
+        <hr>
+        <h5 class="fw-bold">Vision</h5>
+        <p class="mb-1">Services For All</p>
+        <p class="mb-1">Provide Best Services</p>
+        <p>You Will Be Better Than Before</p>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center mt-4 footer-copy">
+      © 2025 FoodExpress. All Rights Reserved. Designed By Eng/ Mariam Hagras
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
